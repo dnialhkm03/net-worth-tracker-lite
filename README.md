@@ -17,3 +17,4 @@ A privacy-first Progressive Web App (PWA) for tracking net worth, investment hol
 
 - **iPhone / iPad (Safari):** Open the live app link, tap **Share**, and select **Add to Home Screen**.
 - **Android (Chrome):** Open the live app link, tap the **`⋮`** menu, and select **Install app** or **Add to Home screen**.
+ 
