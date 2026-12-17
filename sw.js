@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nw-tracker-lite-v1';
+const CACHE_NAME = 'nw-tracker-lite-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
